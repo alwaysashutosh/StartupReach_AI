@@ -1,0 +1,15 @@
+.env
+.env.*
+.git
+.venv
+backend/.venv
+backend/uploads
+backend/tests
+backend/.pytest_cache
+frontend/node_modules
+frontend/dist
+**/__pycache__
+**/*.pyc
+landing.html
+SKILL.md
+Proofr _ Tech Internship Assignment Brief.pdf
